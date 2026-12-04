@@ -9,7 +9,7 @@ One of the individually installable skills in the [vladchatware Hermes skills co
 One command — no tap needed (auto-discovered via [skills.sh](https://skills.sh)):
 
 ```bash
-hermes skills install vladchatware/market-data-integrity/skills/market-data-integrity
+hermes skills install vladchatware/market-data-integrity
 ```
 
 Installed files are security-scanned automatically. Requires [Hermes Agent](https://hermes-agent.nousresearch.com/docs).
@@ -19,7 +19,7 @@ Installed files are security-scanned automatically. Requires [Hermes Agent](http
 
 ```bash
 hermes skills tap add vladchatware/market-data-integrity
-hermes skills install vladchatware/market-data-integrity/skills/market-data-integrity
+hermes skills install vladchatware/market-data-integrity
 ```
 
 Note: tap-based <em>search</em> can be slow on a fresh install (it enumerates the default
